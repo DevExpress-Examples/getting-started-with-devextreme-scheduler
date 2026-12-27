@@ -1,15 +1,14 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import { AppService } from './app.service';
 import type { Appointment } from './app.types';
 
-import { DxSchedulerModule } from 'devextreme-angular/ui/scheduler';
+import { DxSchedulerModule } from 'devextreme-angular';
 
 @Component({
     selector: 'app-root',
     imports: [DxSchedulerModule],
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
     providers: [AppService],
 })
 export class AppComponent {
