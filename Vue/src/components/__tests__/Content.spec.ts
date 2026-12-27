@@ -6,6 +6,6 @@ import Content from '../SchedulerContent.vue';
 describe('Content', () => {
   it('renders properly', () => {
     const wrapper = mount(Content);
-    expect(wrapper.text()).toContain('scheduler');
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
   });
 });
