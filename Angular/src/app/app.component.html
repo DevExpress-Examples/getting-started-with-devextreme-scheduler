@@ -9,9 +9,11 @@
   timeZone="Europe/Berlin"
   [adaptivityEnabled]="true"
 >
-  <dxi-view type="day" [startDayHour]="10" [endDayHour]="22"> </dxi-view>
-  <dxi-view type="week" [startDayHour]="10" [endDayHour]="22"> </dxi-view>
-  <dxi-view type="month"></dxi-view>
-  <dxo-editing [allowDragging]="false" [allowTimeZoneEditing]="true">
-  </dxo-editing>
+  <dxi-scheduler-view type="day" [startDayHour]="10" [endDayHour]="22">
+  </dxi-scheduler-view>
+  <dxi-scheduler-view type="week" [startDayHour]="10" [endDayHour]="22">
+  </dxi-scheduler-view>
+  <dxi-scheduler-view type="month"></dxi-scheduler-view>
+  <dxo-scheduler-editing [allowDragging]="false" [allowTimeZoneEditing]="true">
+  </dxo-scheduler-editing>
 </dx-scheduler>
